@@ -1630,7 +1630,7 @@ x_mob_core.register_mob("pixie:pixie", {
 		mesh = "pixie.glb",
 		visual_size = {x = 16.41, y = 16.41, z = 16.41},
 		backface_culling = false,
-		use_texture_alpha = true,
+		use_texture_alpha = false,
 		glow = 14,
 	},
 

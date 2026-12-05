@@ -871,4 +871,9 @@ assert(dm_threat == true, "Test 20 Failed: Dungeon Master must be flagged as hos
 assert(dm_title == "Dungeon Master", "Test 20 Failed: Dungeon Master title mismatch")
 print("Test 20: Comprehensive False Positive Prevention & Mob Validation Verified.")
 
+assert(pixie_def and pixie_def.initial_properties, "Test 21 Failed: pixie:pixie entity must be registered")
+assert(pixie_def.initial_properties.use_texture_alpha == false,
+	"Test 21 Failed: pixie:pixie must use use_texture_alpha = false for underwater visibility")
+print("Test 21: Underwater Visibility Alpha Mode Verified.")
+
 print("========== ALL TESTS PASSED SUCCESSFULLY! ==========")
